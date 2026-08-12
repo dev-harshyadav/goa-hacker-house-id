@@ -1,0 +1,15 @@
+{
+  "name": "hh-goa-builder-id",
+  "version": "1.3.0",
+  "private": true,
+  "description": "HH Goa 2026 // Builder ID — client-side photo-to-card generator with an optional serverless share-link for a real X image preview.",
+  "scripts": {
+    "dev": "npx --yes vercel dev --listen 3000",
+    "start": "npx --yes vercel dev --listen 3000",
+    "build": "echo 'Static site — no build step required.'"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.7.0",
+    "heic-convert": "^2.1.0"
+  }
+}
